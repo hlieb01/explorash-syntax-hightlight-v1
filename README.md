@@ -36,4 +36,4 @@ Supported tokens are `commentHash`, `commentDoubleSlash`, `commentBlock`, `strin
 
 ## Bundles
 
-The starter catalog contains TOML, YAML, Gradle Groovy, Gradle KTS, and Scala. PNG icons live in `icons/`; the individual JSON files live in `highlights/`.
+The catalog contains 21 bundles and 27 per-file-type JSON rule files. In addition to TOML, YAML, Gradle Groovy, Gradle KTS, and Scala, it includes TypeScript (`.ts`, `.tsconfig`, `tsconfig.json`), JavaScript (`.js`), HTML, Java, Dart, INI, `.config`, Java properties, XAML, XSD, CSS, SCSS, Markdown (`.md`), Python (`.py`), Shell (`.sh`), C, C++, Go, Rust, and SQL. Related formats are grouped into bundles; each file type still has its own JSON rules file. PNG icons live in `icons/`; the individual JSON files live in `highlights/`.

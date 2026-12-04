@@ -35,3 +35,127 @@ bundles:
     highlights:
       - fileType: scala
         file: highlights/scala.json
+  - id: typescript
+    title: "TypeScript & TSConfig"
+    description: "Подсветка TypeScript и TSConfig: .ts, .tsconfig и стандартного tsconfig.json."
+    icon: icons/typescript.png
+    highlights:
+      - fileType: "ts"
+        file: highlights/typescript.ts.json
+      - fileType: "tsconfig"
+        file: highlights/typescript.tsconfig.json
+      - fileType: "tsconfig.json"
+        file: highlights/typescript.tsconfig-json.json
+  - id: javascript
+    title: "JavaScript"
+    description: "Подсветка комментариев, строк, ключевых слов, чисел и boolean-значений JavaScript."
+    icon: icons/javascript.png
+    highlights:
+      - fileType: "js"
+        file: highlights/javascript.json
+  - id: html
+    title: "HTML"
+    description: "Подсветка тегов, строковых атрибутов и чисел в HTML."
+    icon: icons/html.png
+    highlights:
+      - fileType: "html"
+        file: highlights/html.json
+  - id: java
+    title: "Java"
+    description: "Подсветка комментариев, строк, базовых ключевых слов и чисел Java."
+    icon: icons/java.png
+    highlights:
+      - fileType: "java"
+        file: highlights/java.json
+  - id: dart
+    title: "Dart"
+    description: "Подсветка комментариев, строк, базовых ключевых слов и чисел Dart."
+    icon: icons/dart.png
+    highlights:
+      - fileType: "dart"
+        file: highlights/dart.json
+  - id: configuration-files
+    title: "Configuration Files"
+    description: "Общие правила для INI, .config и Java properties: секции, ключи, значения и комментарии."
+    icon: icons/configuration-files.png
+    highlights:
+      - fileType: "ini"
+        file: highlights/config.ini.json
+      - fileType: "config"
+        file: highlights/config.config.json
+      - fileType: "properties"
+        file: highlights/config.properties.json
+  - id: xml-formats
+    title: "XAML & XSD"
+    description: "Подсветка XML-тегов, атрибутов, строк и чисел в XAML и XML Schema."
+    icon: icons/xml-formats.png
+    highlights:
+      - fileType: "xaml"
+        file: highlights/xml.xaml.json
+      - fileType: "xsd"
+        file: highlights/xml.xsd.json
+  - id: stylesheets
+    title: "CSS & SCSS"
+    description: "Подсветка комментариев, свойств, строк и чисел в CSS и SCSS."
+    icon: icons/stylesheets.png
+    highlights:
+      - fileType: "css"
+        file: highlights/styles.css.json
+      - fileType: "scss"
+        file: highlights/styles.scss.json
+  - id: markdown
+    title: "Markdown"
+    description: "Базовая подсветка строк в кавычках и чисел в Markdown."
+    icon: icons/markdown.png
+    highlights:
+      - fileType: "md"
+        file: highlights/markdown.json
+  - id: python
+    title: "Python"
+    description: "Подсветка комментариев, строк, базовых ключевых слов, чисел и boolean в Python."
+    icon: icons/python.png
+    highlights:
+      - fileType: "py"
+        file: highlights/python.json
+  - id: shell
+    title: "Shell"
+    description: "Подсветка комментариев, строк, базовых управляющих слов и чисел в shell-скриптах."
+    icon: icons/shell.png
+    highlights:
+      - fileType: "sh"
+        file: highlights/shell.json
+  - id: c-language
+    title: "C"
+    description: "Подсветка комментариев, строк, базовых ключевых слов и чисел в C."
+    icon: icons/c-language.png
+    highlights:
+      - fileType: "c"
+        file: highlights/c.json
+  - id: cpp
+    title: "C++"
+    description: "Подсветка комментариев, строк, базовых ключевых слов и чисел в C++."
+    icon: icons/cpp.png
+    highlights:
+      - fileType: "cpp"
+        file: highlights/cpp.json
+  - id: go
+    title: "Go"
+    description: "Подсветка комментариев, строк, базовых ключевых слов и чисел в Go."
+    icon: icons/go.png
+    highlights:
+      - fileType: "go"
+        file: highlights/go.json
+  - id: rust
+    title: "Rust"
+    description: "Подсветка комментариев, строк, базовых ключевых слов и чисел в Rust."
+    icon: icons/rust.png
+    highlights:
+      - fileType: "rs"
+        file: highlights/rust.json
+  - id: sql
+    title: "SQL"
+    description: "Базовая подсветка блочных комментариев, строк и числовых/boolean-значений SQL."
+    icon: icons/sql.png
+    highlights:
+      - fileType: "sql"
+        file: highlights/sql.json

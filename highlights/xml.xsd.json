@@ -1,0 +1,25 @@
+{
+  "fileType": "xsd",
+  "rules": [
+    {
+      "token": "xmlTag",
+      "color": "#1565C0"
+    },
+    {
+      "token": "stringDouble",
+      "color": "#2E7D32"
+    },
+    {
+      "token": "stringSingle",
+      "color": "#2E7D32"
+    },
+    {
+      "token": "number",
+      "color": "#EF6C00"
+    },
+    {
+      "token": "boolean",
+      "color": "#C62828"
+    }
+  ]
+}

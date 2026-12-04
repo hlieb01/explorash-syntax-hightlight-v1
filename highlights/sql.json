@@ -1,0 +1,21 @@
+{
+  "fileType": "sql",
+  "rules": [
+    {
+      "token": "commentBlock",
+      "color": "#78909C"
+    },
+    {
+      "token": "stringSingle",
+      "color": "#2E7D32"
+    },
+    {
+      "token": "number",
+      "color": "#EF6C00"
+    },
+    {
+      "token": "boolean",
+      "color": "#C62828"
+    }
+  ]
+}
