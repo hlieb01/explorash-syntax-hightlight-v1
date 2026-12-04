@@ -1,0 +1,37 @@
+version: 1
+bundles:
+  - id: toml
+    title: TOML
+    description: Подсветка ключей, секций, строк, чисел и комментариев TOML.
+    icon: icons/toml.png
+    highlights:
+      - fileType: toml
+        file: highlights/toml.json
+  - id: yaml
+    title: YAML
+    description: Подсветка ключей, скаляров и комментариев YAML.
+    icon: icons/yaml.png
+    highlights:
+      - fileType: yaml
+        file: highlights/yaml.json
+  - id: gradle
+    title: Gradle
+    description: Подсветка Groovy DSL файлов сборки Gradle.
+    icon: icons/gradle.png
+    highlights:
+      - fileType: gradle
+        file: highlights/gradle.json
+  - id: gradle-kts
+    title: Gradle KTS
+    description: Подсветка Kotlin DSL файлов сборки Gradle.
+    icon: icons/gradle-kts.png
+    highlights:
+      - fileType: gradle.kts
+        file: highlights/gradle-kts.json
+  - id: scala
+    title: Scala
+    description: Подсветка комментариев, строк, ключевых слов и чисел Scala.
+    icon: icons/scala.png
+    highlights:
+      - fileType: scala
+        file: highlights/scala.json

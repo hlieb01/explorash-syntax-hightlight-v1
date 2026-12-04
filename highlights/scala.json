@@ -1,0 +1,11 @@
+{
+  "fileType": "scala",
+  "rules": [
+    {"token": "commentDoubleSlash", "color": "#78909C"},
+    {"token": "commentBlock", "color": "#78909C"},
+    {"token": "stringDouble", "color": "#2E7D32"},
+    {"token": "keyword", "color": "#7B1FA2"},
+    {"token": "number", "color": "#EF6C00"},
+    {"token": "boolean", "color": "#C62828"}
+  ]
+}
